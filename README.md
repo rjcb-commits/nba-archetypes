@@ -1,6 +1,6 @@
 # NBA Player Archetypes
 
-Unsupervised clustering of NBA players using per-100-possession and advanced stats. Groups players into statistical profiles that read differently from the traditional five-position framework (PG / SG / SF / PF / C). The groupings depend on the season, features, filters, scaling, and choice of K — they are one representation, not a fixed truth about the game.
+Unsupervised clustering of NBA players using per-100-possession and advanced stats. Groups players into statistical profiles that read differently from the traditional five-position framework (PG / SG / SF / PF / C). The groupings depend on the season, features, filters, scaling, and choice of K. They are one representation, not a fixed truth about the game.
 
 **Live demo:** [nbaarchetypes.streamlit.app](https://nbaarchetypes.streamlit.app/)
 
